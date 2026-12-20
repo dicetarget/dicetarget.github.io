@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Dice Target: duel invitation</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body data-kind="invite">
+<main>
+  <p class="brand">Dice Target</p>
+
+  <section id="valid" hidden>
+    <h1>You are invited to a duel</h1>
+    <p>A friend sent you an invite code for Duels in Dice Target.</p>
+    <div class="card">
+      <p class="small">Invite code</p>
+      <div class="code" id="code" aria-label="Invite code"></div>
+      <button type="button" id="copy">Copy code</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </div>
+    <h2>How to connect</h2>
+    <ol>
+      <li>Copy the code and open Dice Target.</li>
+      <li>Open Duels and tap "Enter invite code".</li>
+      <li>Paste the code. You get a confirmation code to send back to your friend.</li>
+    </ol>
+    <p class="small">The invite code works once and expires 48 hours after it was created. Only use a code from someone you know.</p>
+  </section>
+
+  <section id="invalid" hidden>
+    <h1>This link is not complete</h1>
+    <p>The invite code is missing or damaged. Open the link from your friend's message again, or ask your friend for a new invite.</p>
+  </section>
+
+  <noscript>
+    <h1>Duel invitation</h1>
+    <p>This page needs JavaScript to show the invite code. You can also ask your friend to send the code as text.</p>
+  </noscript>
+
+  <h2>Get Dice Target</h2>
+  <a class="store" href="https://apps.apple.com/app/dice-target/id6787317407" rel="noopener noreferrer">Download on the App Store</a>
+  <a class="store" href="https://play.google.com/store/apps/details?id=com.kwokkinlau.dicetarget" rel="noopener noreferrer">Get it on Google Play</a>
+
+  <p class="small">This page uses no cookies, no analytics and no tracking. The code is read in your browser and is not sent to this website. Like every website, the host (GitHub Pages) receives your IP address when the page loads. <a href="https://docs.google.com/document/d/1QWrwkDulVzqZl0bgvsXc3VUadOiT1FD0rdNJK5Sgr9s/preview" rel="noopener noreferrer">Privacy policy</a></p>
+</main>
+<script src="/invite.js"></script>
+</body>
+</html>

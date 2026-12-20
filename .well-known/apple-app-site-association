@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["74LMHD8ADX.com.kwokkinlau.dicetarget"],
+        "components": [
+          { "/": "/i", "comment": "Duel invite link" },
+          { "/": "/c", "comment": "Duel confirmation link" }
+        ]
+      }
+    ]
+  }
+}

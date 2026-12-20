@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kwokkinlau.dicetarget",
+      "sha256_cert_fingerprints": [
+        "E0:26:AF:A6:92:4F:4D:D3:E2:09:24:10:AE:01:3B:52:41:A6:9F:D1:8C:41:FA:7A:E0:8C:EF:C8:B8:18:19:CA"
+      ]
+    }
+  }
+]
